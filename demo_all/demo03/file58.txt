@@ -1,0 +1,2 @@
+These words are written in file.
+这是新加入的文件内容
